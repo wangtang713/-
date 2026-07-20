@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Group-Name: u442.cosmic
+Project-Name: u442-pjp02-cloud02-app02
+Bundle-Version: 1.0.0
+Build-Num: 20260720090250514
+Build-Date: 2026-07-20 09:02:50
+Build-Jdk: 11.0.25
+Built-By: Kingdee Cosmic Developer Tools
+Build-Tool: Gradle 7.6.3
+Git-Commit-Hash: 
+Git-Branch: 
+Cloud-Name: 
+App-Name: 
+Jar-Id: 
+Build-Image: 
+
